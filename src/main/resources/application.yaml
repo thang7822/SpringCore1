@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: demo
+
+app:
+  system:
+    name: "HUS-System"
+  messages:
+    init: "Chào mừng b đến với Demo Spring!"
+    destroy: "Tạm biệt, hẹn gặp lại!"
